@@ -5,28 +5,28 @@
 class Tailpipe < Formula
   desc "Open source SIEM for instant log insights, powered by DuckDB. Analyze millions of events in seconds, right from your terminal."
   homepage "https://tailpipe.io/"
-  version "0.9.0"
+  version "0.9.1"
   license "AGPL-3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/turbot/tailpipe/releases/download/v0.9.0/tailpipe.darwin.arm64.tar.gz"
-      sha256 "f566c75cc2478fa658ac0637c003baeca900b5d3a7c398aab8cf3e8248aefb0e"
+      url "https://github.com/turbot/tailpipe/releases/download/v0.9.1/tailpipe.darwin.arm64.tar.gz"
+      sha256 "63d4c53309c29d7d2743b9aaec20974e3a5cc35bb4e14ab2354b6926273257d6"
     end
     on_intel do
-      url "https://github.com/turbot/tailpipe/releases/download/v0.9.0/tailpipe.darwin.amd64.tar.gz"
-      sha256 "9c393f73e281813dc3ca8d94f7f00cc949a9e206df518a034070b73bb5e84adf"
+      url "https://github.com/turbot/tailpipe/releases/download/v0.9.1/tailpipe.darwin.amd64.tar.gz"
+      sha256 "4109a9f419107c561e811a7753964b10bbb2db164625e7c16f7338ff81d30c77"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/turbot/tailpipe/releases/download/v0.9.0/tailpipe.linux.arm64.tar.gz"
-      sha256 "bc102185240942393c9679e38493c3adaa9e39c4b62cc3b6b8b619bd04ef3a2e"
+      url "https://github.com/turbot/tailpipe/releases/download/v0.9.1/tailpipe.linux.arm64.tar.gz"
+      sha256 "5e1a82f5fe5b5722f490358215922ee960852bf223f18e1087753e4c99930fb0"
     end
     on_intel do
-      url "https://github.com/turbot/tailpipe/releases/download/v0.9.0/tailpipe.linux.amd64.tar.gz"
-      sha256 "1b615914a52b3d99968155aaeb7b9112fd20fad6646ef8ea25e53a45963476a0"
+      url "https://github.com/turbot/tailpipe/releases/download/v0.9.1/tailpipe.linux.amd64.tar.gz"
+      sha256 "f24365a3d18a3f50b164f29a05f7e7be63ffb17beceaf1ae3c206292e4497321"
     end
   end
 
