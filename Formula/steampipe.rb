@@ -5,28 +5,28 @@
 class Steampipe < Formula
   desc "Steampipe exposes APIs and services as a high-performance relational database, giving you the ability to write SQL-based queries to explore, assess and report on dynamic data."
   homepage "https://steampipe.io/"
-  version "2.5.5"
+  version "2.6.0"
   license "AGPL-3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/turbot/steampipe/releases/download/v2.5.5/steampipe_darwin_arm64.zip"
-      sha256 "08ca0a736b46d74f8a4c3124fb4c11186782e95e0f133f13f2e577c3757b84d6"
+      url "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_darwin_arm64.zip"
+      sha256 "0bb516e00c75e03485abaf377c7c151ccb1cd39db339b9245feebf2c5fb560eb"
     end
     on_intel do
-      url "https://github.com/turbot/steampipe/releases/download/v2.5.5/steampipe_darwin_amd64.zip"
-      sha256 "8ff2ba0b40f8f2ada3bfd4ae8bd7ea1dd2e14e0feca539ed8ecbf2894792c36d"
+      url "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_darwin_amd64.zip"
+      sha256 "6fe5c0099602ce6d74a37096bdf920f0f79e139eec0d90dcf27e90809d55775b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/turbot/steampipe/releases/download/v2.5.5/steampipe_linux_arm64.tar.gz"
-      sha256 "cd0719bf82ac34e76e017ec0ba65449a8ea97e89da24db8fee95da20aceea392"
+      url "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_linux_arm64.tar.gz"
+      sha256 "6b7fb08e43580c837d6201762a9379de00b9cd72567e0401cce1863149c16400"
     end
     on_intel do
-      url "https://github.com/turbot/steampipe/releases/download/v2.5.5/steampipe_linux_amd64.tar.gz"
-      sha256 "a940478f7da7f877f2f7bc4d5128aa18263523ab2fa766b82733d8b2f915819e"
+      url "https://github.com/turbot/steampipe/releases/download/v2.6.0/steampipe_linux_amd64.tar.gz"
+      sha256 "786149cb4b43aca42e90c2a5f13072af36e0c4ac2d491274da58dcbaa943a50e"
     end
   end
 
