@@ -5,28 +5,28 @@
 class Powerpipe < Formula
   desc "Dashboards for DevOps. Visualize cloud configurations. Assess security posture against a massive library of benchmarks. Build custom dashboards with code."
   homepage "https://powerpipe.io/"
-  version "1.9.2"
+  version "1.9.3"
   license "AGPL-3.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/turbot/powerpipe/releases/download/v1.9.2/powerpipe.darwin.arm64.tar.gz"
-      sha256 "0bd5db0edf1dfa5334975c931d031782004ad6db6a0612298d61d11ba1de8ca9"
+      url "https://github.com/turbot/powerpipe/releases/download/v1.9.3/powerpipe.darwin.arm64.tar.gz"
+      sha256 "686f90d9a0dac4b8f5d34b12680dda0ec2d03463521b734c05314d3107e3a00e"
     end
     on_intel do
-      url "https://github.com/turbot/powerpipe/releases/download/v1.9.2/powerpipe.darwin.amd64.tar.gz"
-      sha256 "a6d213c8bfe6257f504023140c9b0effeecb38b029d1e82b30a62d6454054b54"
+      url "https://github.com/turbot/powerpipe/releases/download/v1.9.3/powerpipe.darwin.amd64.tar.gz"
+      sha256 "a3ed114751f8eb8878b97ff71ad0c48dafe745658a754512d93a45dce8b36645"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/turbot/powerpipe/releases/download/v1.9.2/powerpipe.linux.arm64.tar.gz"
-      sha256 "e4bf6f36576e1847245178bc248f9dac8ef42a2118c6e9537971b3ae44801013"
+      url "https://github.com/turbot/powerpipe/releases/download/v1.9.3/powerpipe.linux.arm64.tar.gz"
+      sha256 "5ed931898213a12ece80dcc0466c750743c9d4cd9c14b00a529f041647e5a84e"
     end
     on_intel do
-      url "https://github.com/turbot/powerpipe/releases/download/v1.9.2/powerpipe.linux.amd64.tar.gz"
-      sha256 "2817b01e06e88b9cf055177846cf841b8ee21633376ef10aae054498499b08ad"
+      url "https://github.com/turbot/powerpipe/releases/download/v1.9.3/powerpipe.linux.amd64.tar.gz"
+      sha256 "79a4f62f7beb18941a4e3a27901ef1a30d49ae719735734a0c22539b95fae010"
     end
   end
 
